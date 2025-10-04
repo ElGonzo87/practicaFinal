@@ -1,0 +1,59 @@
+---------------------------------------------------
+Problemática:
+"Se debe convertir divisa (EURO - DOLAR) a Pesos Mexicanos"
+---------------------------------------------------
+
+#Cotizacion Dolar - $MEX = 1 - 18.38
+#Cotizacion Euro - $MEX = 1 - 21.58
+
+
+
+---------------------------------------------------
+Algoritmo:
+
+1. Solicitar al usuario que ingrese el monto a convertir
+2. Solicitar al usuario que seleccione opción de moneda
+3. Solicitar cotización actual del euro o dolar respecto al peso mex
+4. Procesar cálcjulo del monto final
+5. Mostrar al usuario la respuesta
+6. Consultar is desea hacer otra conversión
+---------------------------------------------------
+
+---------------------------------------------------
+Pseudocódigo:
+
+Inicio del programa
+// Paso 1: Solicitar al usuario que ingrese el monto a convertir
+    Mostrar Mensaje: "Por favor, ingresar monto a convertir"
+    Leer dato ingresado y asignarlo a variable monto_a_conv
+
+// Paso 2: Solicitar al usuario que seleccione opción de moneda
+    Mostrar Mensaje: "Seleccionar opción de moneda (Ingresar sólo el número de opción): "
+    Mostrar Mensaje: "1. USD"
+    Mostrar Mensaje: "2. Euro"
+    Leer dato ingresado y asignarlo a variable divisa
+
+// Paso 3: Evaluar si variable divisa es opcion 1 u opcion 2
+    Si divisa == 1 entonces
+        Mostrar mensaje: "Ingresar cotización actual del USD: "
+        Leer dato ingresado y asignarlo a variable cotizacion_USD
+    Si no entonces
+        Mostrar mensaje: "Ingresar cotización actual del EURO: "
+        Leer dato ingresado y asignarlo a variable cotizacion_euro
+
+// Paso 4: Procesar cálculo
+    Si divisa == 1 entonces
+        Asignar a variable monto_convertido el resultado monto_a_conv/ cotizacion_USD
+        
+    si no entonces
+        Asignar a variable monto_convertido el resultado monto_a_conv/ cotizacion_euro
+
+// Paso 5: Mostrar al usuario la respuesta
+    Mostrar mensaje: "El monto total final es: "
+
+// Paso 5: Consultar a usuario si desea hacer otra conversión
+    Mostrar mensaje: "Querés hacer otra conversión?".
+
+    FIN
+
+---------------------------------------------------
